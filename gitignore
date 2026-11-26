@@ -1,0 +1,41 @@
+# MATLAB temporary and generated files
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# SolidWorks temporary, lock, and backup files
+~$*
+*.sldprt.lock
+*.sldasm.lock
+*.slddrw.lock
+*.sldprt.bak
+*.sldasm.bak
+*.slddrw.bak
+*.sldprt~
+*.sldasm~
+*.slddrw~
+
+# LaTeX auxiliary files (keep PDFs tracked)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# General temporary and operating-system files
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
